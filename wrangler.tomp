@@ -1,0 +1,8 @@
+name = "tx-sunwin"
+main = "worker.js"
+compatibility_date = "2026-04-01"
+workers_dev = true
+
+[vars]
+TX_BRAND = "sun.win"
+TX_PID = "4"
